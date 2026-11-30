@@ -26,7 +26,6 @@ public class ChessBlock extends SquareBoardBlock {
         super(properties);
     }
 
-
     //? if <=26.2 {
     @Override
     protected @NotNull MapCodec<? extends SquareBoardBlock> codec() {
